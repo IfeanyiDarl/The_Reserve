@@ -526,7 +526,7 @@ h1, h2, h3, h4, h5, h6,
 /* 🟢 GUIDED — make it look like a footer. */
 .site-footer {
     background-color: var(--color-border);
-    color: #e7e5e4; /* Elegant light-gray text color */
+    color: #1c1b1b; /* Elegant light-gray text color */
     padding: 4rem 0; /* Generous top and bottom spacing */
 }
 
@@ -580,12 +580,12 @@ h1, h2, h3, h4, h5, h6,
     justify-content: center;
     flex-wrap: wrap;
     gap: 1.5rem;
-    margin-bottom: 0.75rem; /* Space between links and copyright text */
+    margin-bottom: 0.75rem; /* Space between links and copyright text */  
 }
 
 /* 1. Transitions on Nav Links */
 .footer-links a {
-    color: #a8a29e; /* Muted stone-gray */
+    color: #1c1b1b; /* Muted stone-gray */
     text-decoration: none;
     font-size: 0.9rem;
     font-weight: 500;
@@ -613,7 +613,7 @@ h1, h2, h3, h4, h5, h6,
     height: 44px;
     border-radius: 50%;        /* Perfect circle */
     border: 1px solid #44403c; /* Thin dark border */
-    color: #e7e5e4;            /* Default icon color */
+    color: #747878;            /* Default icon color */
     text-decoration: none;
     background-color: transparent;
     transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
