@@ -107,7 +107,7 @@
                     <button class="category-chip" data-filter="mains">Heritage Mains</button>
                     <button class="category-chip" data-filter="vegetarian">Botanical Choices</button>
                 </div>
-                -->
+                
 
                 <!-- =========================================================
                      🎓 STUDENT TASK 1 — SEASONAL CURATION GRID  (Bootstrap)
@@ -139,8 +139,14 @@
                     <!-- ⭐ EXAMPLE CARD — this is your model. Copy this whole
                          <div class="col..."> block for each new dish and just
                          swap the image, title, price and description. -->
-                    <div class="col-12 col-md-4 menu-col">
-                        <div class="menu-card">
+                    <div class="col-12 col-md-4 menu-col" data-category="seafood signature">
+                        <div class="menu-card"
+                             data-bs-toggle="modal" data-bs-target="#itemModal"
+                             data-title="Pan-Seared Scallops"
+                             data-price="$28"
+                             data-short="Succulent scallops with pea puree"
+                             data-img="https://lh3.googleusercontent.com/aida-public/AB6AXuA-LDzOWMYdkfTuG-FBvALrrbH2OsjLXc4ykbac5EIs8G7E0ulGl7y0M2Yuysm_zr2OnTvT8RVf00h_vdRNhm66L_UMNfnoGCh0hou16V63vmPCSLT9nkR8IDUhi9yMyCYMxHoHGRU0-6Q1lLOGHE7r20Cjf4fiS_8NP6SHCibYij_kDcVwJCyJ0WvZRu_BcFg0CWcS7Y7g1bVrp9kUBRNLl0KEsdXj2bGHlAviUvlyHSgFersBPpiYk-dHt8MnwskWv1yyB5yYTPQ"
+                             data-long="Premium wild-caught Atlantic scallops hand-seared over maximum heat to yield a golden crust, situated over a delicate sweet pea and micro-herb reduction.">
                             <div class="menu-img-container">
                                 <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-LDzOWMYdkfTuG-FBvALrrbH2OsjLXc4ykbac5EIs8G7E0ulGl7y0M2Yuysm_zr2OnTvT8RVf00h_vdRNhm66L_UMNfnoGCh0hou16V63vmPCSLT9nkR8IDUhi9yMyCYMxHoHGRU0-6Q1lLOGHE7r20Cjf4fiS_8NP6SHCibYij_kDcVwJCyJ0WvZRu_BcFg0CWcS7Y7g1bVrp9kUBRNLl0KEsdXj2bGHlAviUvlyHSgFersBPpiYk-dHt8MnwskWv1yyB5yYTPQ" alt="Pan-Seared Scallops">
                             </div>
@@ -153,68 +159,90 @@
                     </div>
 
                     <!-- 🟢 TODO: add the "Truffle Risotto" card here -->
-                    <div class="col-12 col-md-4 menu-col">
-                        <div class="menu-card">
-                            <div class="menu-img-container">
-                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsjojyPVVXXDxz3_OAlPxDqq0WSTMkHPQovyIs7dk4TZOdxvq5OlfAFoLffWL9WmJpfCdl6ZwgOJosjYi_VH7hF8WG3gZ5GVvsZFD1pE9imMZzvAuq7nqwcUqG26Tr60dryVUKvV_Kjg_gbzoOhMkNVyKWvxL42CuuhOgbDjd1BPMHfvb0sFAqAbwu4Bz88vYalkPhEaFvbYTPrYlOkbfZ2oLCSWlrS-z09cVnfRtA4sSV51W7ut5smqJ0qSkRl9dGVPvDfHUwYb0">
-                            </div>
-                            <div class="d-flex justify-content-between align-items-baseline mb-1">
-                                <h4 class="menu-title">Truffle Risotto</h4>
-                                <span class="menu-price">$34</span>
-                            </div>
-                            <p class="menu-desc">Creamy arborio rice with rice truffle</p>
-                        </div>
+                    <!-- 🟢 "Truffle Risotto" card -->
+                    <div class="col-12 col-md-4 menu-col" data-category="vegetarian signature">
+                    <div class="menu-card"
+                      data-bs-toggle="modal" data-bs-target="#itemModal"
+                      data-title="Truffle Risotto"
+                      data-price="$34"
+                      data-short="Creamy arborio rice with black truffle"
+                     data-img="https://lh3.googleusercontent.com/aida-public/AB6AXuCsjojyPVVXXDxz3_OAlPxDqq0WSTMkHPQovyIs7dk4TZOdxvq5OlfAFoLffWL9WmJpfCdl6ZwgOJosjYi_VH7hF8WG3gZ5GVvsZFD1pE9imMZzvAuq7nqwcUqG26Tr60dryVUKvV_Kjg_gbzoOhMkNVyKWvxL42CuuhOgbDjd1BPMHfvb0sFAqAbwu4Bz88vYalkPhEaFvbYTPrYlOkbfZ2oLCSWlrS-z09cVnfRtA4sSV51W7ut5smqJ0qSkRl9dGVPvDfHUwYb0"
+                     data-long="Slow-stirred arborio rice finished with a generous shaving of black truffle and aged parmesan for a rich, earthy depth.">
+                    <div class="menu-img-container">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsjojyPVVXXDxz3_OAlPxDqq0WSTMkHPQovyIs7dk4TZOdxvq5OlfAFoLffWL9WmJpfCdl6ZwgOJosjYi_VH7hF8WG3gZ5GVvsZFD1pE9imMZzvAuq7nqwcUqG26Tr60dryVUKvV_Kjg_gbzoOhMkNVyKWvxL42CuuhOgbDjd1BPMHfvb0sFAqAbwu4Bz88vYalkPhEaFvbYTPrYlOkbfZ2oLCSWlrS-z09cVnfRtA4sSV51W7ut5smqJ0qSkRl9dGVPvDfHUwYb0" alt="Truffle Risotto">
                     </div>
-
-
-                    <!-- 🟢 TODO: add the "Filet Mignon" card here -->
-                     <div class="col-12 col-md-4 menu-col">
-                        <div class="menu-card">
-                            <div class="menu-img-container">
-                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI7_AOZmmnZIewpy1NgZxRmDnVudMDzpsMStL2IpYADVH9Ik8GjFDbLPYoSjXe_PZi6koctbyC3Wy0acY3NvAf8iUdpSR15XV8902deiFfB3FbOSrQVhFh97PkjDEWyj3Q9wqt1Pb4lpwKprpLfjF_SNEhybVfzLK8LnZEJ8IKV2rocxg5I6zL2Ula1BHm8zG02Q2Nn6461DY44NUM6FNJlDK4DZGXz9jVzm9MOpZjNRxg0rcGi5qVgeIyjP0HVc9-DWOjEXbgIlg">
-                            </div>
-                            <div class="d-flex justify-content-between align-items-baseline mb-1">
-                                <h4 class="menu-title">Filet Mignon</h4>
-                                <span class="menu-price">$42</span>
-                            </div>
-                            <p class="menu-desc">Grass-fed beef with rosemary butter</p>
-                        </div>
+                    <div class="d-flex justify-content-between align-items-baseline mb-1">
+                    <h4 class="menu-title">Truffle Risotto</h4>
+                    <span class="menu-price">$34</span>
                     </div>
-
-
-                    <!--🔴 TODO (research): add "Lavender Glazed Duck"  -->
-                    <div class="col-12 col-md-4 menu-col">
-                        <div class="menu-card">
-                            <div class="menu-img-container">
-                                <img src="https://images.unsplash.com/photo-1514944288352-fffac99f0bdf?auto=format&fit=crop&w=600&q=80" alt="Lavender Glazed Duck">
-                            </div>
-                            <div class="d-flex justify-content-between align-items-baseline mb-1">
-                             <h4 class="menu-title">Lavender Glazed Duck</h4>
-                             <span class="menu-price">$38</span>
-                            </div>
-                            <p class="menu-desc">Oak-grilled duck breast with cherry reductions and organic lavender honey glaze.</p>
-                        </div>
-                    </div>
-                    
-                    
-                    
-                    <!-- + "Botanical Garden Tart" -->
-                   <div class="col-12 col-md-4 menu-col">
-                        <div class="menu-card">
-                            <div class="menu-img-container">
-                                <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=600&q=80" alt="Botanical Garden Tart">
-                            </div>
-                            <div class="d-flex justify-content-between align-items-baseline mb-1">
-                             <h4 class="menu-title">Botanical Garden Tart</h4>
-                            <span class="menu-price">$16</span>
-                            </div>
-                            <p class="menu-desc">Handcrafted shortbread pastry filled with local elderberry cream, edible flowers, and fresh seasonal berries.</p>
-                        </div>
-                    </div> 
-
-
+                    <p class="menu-desc">Creamy arborio rice with black truffle</p>
+                   </div>
                 </div>
-
+                   
+                    <!-- 🟢 TODO: add the "Filet Mignon" card here -->
+                       <!-- 🟢 "Filet Mignon" card -->
+                <div class="col-12 col-md-4 menu-col" data-category="mains signature">
+                <div class="menu-card"
+                 data-bs-toggle="modal" data-bs-target="#itemModal"
+                 data-title="Filet Mignon"
+                 data-price="$42"
+                 data-short="Grass-fed beef with rosemary butter"
+                 data-img="https://lh3.googleusercontent.com/aida-public/AB6AXuBI7_AOZmmnZIewpy1NgZxRmDnVudMDzpsMStL2IpYADVH9Ik8GjFDbLPYoSjXe_PZi6koctbyC3Wy0acY3NvAf8iUdpSR15XV8902deiFfB3FbOSrQVhFh97PkjDEWyj3Q9wqt1Pb4lpwKprpLfjF_SNEhybVfzLK8LnZEJ8IKV2rocxg5I6zL2Ula1BHm8zG02Q2Nn6461DY44NUM6FNJlDK4DZGXz9jVzm9MOpZjNRxg0rcGi5qVgeIyjP0HVc9-DWOjEXbgIlg"
+                data-long="A grass-fed tenderloin, seared to order and topped with a rosemary compound butter that melts over the plate.">
+                <div class="menu-img-container">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI7_AOZmmnZIewpy1NgZxRmDnVudMDzpsMStL2IpYADVH9Ik8GjFDbLPYoSjXe_PZi6koctbyC3Wy0acY3NvAf8iUdpSR15XV8902deiFfB3FbOSrQVhFh97PkjDEWyj3Q9wqt1Pb4lpwKprpLfjF_SNEhybVfzLK8LnZEJ8IKV2rocxg5I6zL2Ula1BHm8zG02Q2Nn6461DY44NUM6FNJlDK4DZGXz9jVzm9MOpZjNRxg0rcGi5qVgeIyjP0HVc9-DWOjEXbgIlg" alt="Filet Mignon">
+               </div>
+               <div class="d-flex justify-content-between align-items-baseline mb-1">
+                <h4 class="menu-title">Filet Mignon</h4>
+                <span class="menu-price">$42</span>
+            </div>
+            <p class="menu-desc">Grass-fed beef with rosemary butter</p>
+            </div>
+        </div>
+                    
+                    <!--🔴 TODO (research): add "Lavender Glazed Duck"  -->
+                        <!-- 🔴 "Lavender Glazed Duck" card -->
+    <div class="col-12 col-md-4 menu-col" data-category="mains">
+        <div class="menu-card"
+             data-bs-toggle="modal" data-bs-target="#itemModal"
+             data-title="Lavender Glazed Duck"
+             data-price="$38"
+             data-short="Oak-grilled duck breast with cherry reductions"
+             data-img="https://images.unsplash.com/photo-1514944288352-fffac99f0bdf?auto=format&fit=crop&w=600&q=80"
+             data-long="Oak-grilled duck breast finished with a cherry reduction and a delicate organic lavender honey glaze.">
+            <div class="menu-img-container">
+                <img src="https://images.unsplash.com/photo-1514944288352-fffac99f0bdf?auto=format&fit=crop&w=600&q=80" alt="Lavender Glazed Duck">
+            </div>
+            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                <h4 class="menu-title">Lavender Glazed Duck</h4>
+                <span class="menu-price">$38</span>
+            </div>
+            <p class="menu-desc">Oak-grilled duck breast with cherry reductions and organic lavender honey glaze.</p>
+        </div>
+    </div>
+                                        
+                    <!-- + "Botanical Garden Tart" -->
+                        <!-- "Botanical Garden Tart" card -->
+    <div class="col-12 col-md-4 menu-col" data-category="vegetarian">
+        <div class="menu-card"
+             data-bs-toggle="modal" data-bs-target="#itemModal"
+             data-title="Botanical Garden Tart"
+             data-price="$16"
+             data-short="Handcrafted shortbread with elderberry cream"
+             data-img="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=600&q=80"
+             data-long="Handcrafted shortbread pastry filled with local elderberry cream, edible flowers, and fresh seasonal berries.">
+            <div class="menu-img-container">
+                <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=600&q=80" alt="Botanical Garden Tart">
+            </div>
+            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                <h4 class="menu-title">Botanical Garden Tart</h4>
+                <span class="menu-price">$16</span>
+            </div>
+            <p class="menu-desc">Handcrafted shortbread pastry filled with local elderberry cream, edible flowers, and fresh seasonal berries.</p>
+        </div>
+    </div>
+</div>
+                  
                 <!-- 🔜 WEEK 3: the "View Full Dinner Menu" toggle needs JavaScript.
                       For now we simply show every dish above. Un-comment in the JS lesson.  -->
                 <div class="text-center mt-5">
@@ -491,7 +519,7 @@
          🔜 WEEK 3: JavaScript fills this pop-up in when a menu card is
          clicked, so it is parked for now. Un-comment in the JS lesson.
          ========================================================= -->
-    <!--
+    <!-- <!--  -->
     <div class="modal fade" id="itemModal" tabindex="-1" aria-labelledby="itemModalLabel" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content border-0 shadow-lg">
@@ -523,14 +551,13 @@
             </div>
         </div>
     </div>
-    -->
 
 
     <!-- Bootstrap 5.3.3 JavaScript bundle (includes Popper for modals/dropdowns) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <!-- 🔜 WEEK 3 (JavaScript lesson): un-comment the line below and the page
          comes to life — menu filtering, detail pop-ups, and booking saving. -->
-    <!-- <script src="js/script.js"></script> -->
+    <script src="./script/script.js" defer></script>
 
 </body>
 </html>
